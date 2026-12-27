@@ -5,7 +5,7 @@ building things that go from hardware to models: agent systems in Python, and cu
 
 ### What I'm building
 
-- **Noesis** (private, in active development): a self-hosted AI assistant that runs on my own hardware.
+- **[Noesis](https://github.com/NemoNobody42/noesis)** (showcase; code is private): a self-hosted AI assistant that runs on my own hardware.
   Python, with long-term memory in a temporal knowledge graph (Graphiti + FalkorDB), tools over MCP, voice,
   and permission checks before anything irreversible.
 - **[Smartwatch](https://github.com/NemoNobody42/Smartwatch)**: ESP32-S3 watch firmware in C with heart
